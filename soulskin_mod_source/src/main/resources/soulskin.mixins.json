@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "soulskin.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ChunkMapInvoker",
+    "PlayerInfoPacketMixin",
+    "PlayerNameMixin",
+    "ServerTickMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

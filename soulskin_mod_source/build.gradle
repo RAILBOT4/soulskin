@@ -1,0 +1,9 @@
+plugins { id 'fabric-loom' version '1.14-SNAPSHOT' }
+version = '1.0.0'
+group = 'soulskin'
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.11'
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.18.4'
+}
+java { toolchain { languageVersion = JavaLanguageVersion.of(21) } }

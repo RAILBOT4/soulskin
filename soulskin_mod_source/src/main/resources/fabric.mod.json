@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "soulskin",
+  "version": "1.0.0",
+  "name": "Soul Skin",
+  "environment": "*",
+  "mixins": [
+    "soulskin.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11"
+  }
+}
